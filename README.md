@@ -1,10 +1,7 @@
-# CS184/284A Fall 2026 Homework 4 Write-Up
+# CS184 Homework 4 write-up
 
-This is the starter repository for the public Homework 4 write-up website.
+Author: Yuheng Wang
 
-- Edit `index.html` with your names, links, explanations, and results.
-- Add result images under `assets/` and reference them with relative paths.
-- Repo184 enables GitHub Pages from the repository root automatically.
-- Follow the course homework instructions for the required content and Gradescope submission.
+Published report: https://cal-cs184-student.github.io/hw4-yuh-writeup/
 
-The generated student repository and website are public. Do not commit assignment code, credentials, solutions for other assignments, or other private material here.
+This repository contains the public report and figures only.
